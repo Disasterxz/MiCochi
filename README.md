@@ -7,7 +7,7 @@
 **Tu cochinito digital: ahorra, registra y controla tus gastos, 100% en tu teléfono.**
 Periodos, gastos, tienditas, tarjetas de débito y crédito con compras a meses, recordatorios y registro automático desde las notificaciones de tu banco.
 
-[![Versión](https://img.shields.io/badge/versión-3.3-B8461B?style=for-the-badge)](../../releases/latest)
+[![Versión](https://img.shields.io/badge/versión-3.4-B8461B?style=for-the-badge)](../../releases/latest)
 [![Android](https://img.shields.io/badge/Android-10%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](../../releases/latest)
 [![Tamaño](https://img.shields.io/badge/APK-7.9%20MB-5E554A?style=for-the-badge)](../../releases/latest)
 
@@ -46,7 +46,7 @@ Periodos, gastos, tienditas, tarjetas de débito y crédito con compras a meses,
 | ⚡ | **Registro automático** | Opcional. Cuando tu **banco o billetera** (BBVA, Santander, Nu, Mercado Pago, Stori…) te notifica una compra o retiro, la app anota el monto, el comercio, su categoría, el día y la hora. Ignora tiendas, cupones y promociones. Todo se analiza dentro del teléfono. |
 | 📴 | **Funciona sin internet** | Todo se guarda en el teléfono; los logos quedan guardados para verse sin conexión. |
 | 🔄 | **Se actualiza sola** | Al abrirla revisa si hay versión nueva y la descarga. Las actualizaciones son obligatorias; sin internet la app sigue funcionando normal. En **Perfil → Actualizaciones** ves tu versión y puedes buscar actualizaciones pendientes. |
-| 🧩 | **Widgets** | 5 widgets estilo iOS, en claro y oscuro, para tu pantalla de inicio: **Saldo**, **Libre para ti**, **Por pagar**, **Tarjetas** (deuda, disponible y próximo pago) y **Resumen**. Muestran los días que le quedan al periodo con una barra de avance y cuánto te toca al día, y cambian su contenido según el tamaño que les des. Se actualizan solos. |
+| 🧩 | **Widgets** | 5 widgets estilo iOS, en claro y oscuro, para tu pantalla de inicio: **Saldo**, **Libre para ti**, **Por pagar**, **Tarjetas** (deuda, disponible y próximo pago) y **Resumen**. Muestran los días que le quedan al periodo con una barra de avance y cuánto te toca al día, y se acomodan a cualquier tamaño: si los estiras, muestran tus siguientes pagos en una lista que puedes deslizar. Se actualizan solos. |
 | 📅 | **Calendario** | Lo que gastaste cada día, tus recordatorios y el periodo actual en una sola vista. |
 | 👤 | **Perfil y evaluación** | Foto de perfil y tus datos. Ve cuánto gastas al mes, por quincena y por semana, qué porcentaje de tu sueldo es (en un anillo) y en qué categorías gastas más, con anillos de porcentaje. |
 | 📊 | **Análisis** | Gráficas por categoría y estudio mensual de en qué gastas más. |
