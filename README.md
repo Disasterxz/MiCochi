@@ -5,9 +5,9 @@
 # MiCochi
 
 **Tu cochinito digital: ahorra, registra y controla tus gastos, 100% en tu teléfono.**
-Periodos, gastos, tienditas, tarjetas de débito y crédito con compras a meses, recordatorios y registro automático desde las notificaciones de tu banco.
+Periodos, gastos, efectivo en tu cartera, pasajes, tienditas, tarjetas de débito y crédito con compras a meses, recordatorios y registro automático desde las notificaciones de tu banco.
 
-[![Versión](https://img.shields.io/badge/versión-3.4-B8461B?style=for-the-badge)](../../releases/latest)
+[![Versión](https://img.shields.io/badge/versión-4.0-B8461B?style=for-the-badge)](../../releases/latest)
 [![Android](https://img.shields.io/badge/Android-10%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](../../releases/latest)
 [![Tamaño](https://img.shields.io/badge/APK-7.9%20MB-5E554A?style=for-the-badge)](../../releases/latest)
 
@@ -28,13 +28,15 @@ Periodos, gastos, tienditas, tarjetas de débito y crédito con compras a meses,
 
 | | Función | Detalle |
 |---|---|---|
-| 🏠 | **Inicio de un vistazo** | Cuánto te queda, con una barra que reparte tu ingreso entre **pagado**, **por pagar** y **libre** (en rojo si te falta dinero). Botones rápidos para anotar un gasto, una compra en la tiendita o un ingreso. |
+| 🏠 | **Inicio de un vistazo** | Cuánto te queda, con una barra que reparte tu ingreso entre **pagado**, **por pagar** y **libre** (en rojo si te falta dinero). Botones rápidos para anotar un gasto, una compra en la tiendita, tus pasajes o un ingreso. |
+| 👛 | **Efectivo en tu cartera** | Anota cuánto dinero traes en la cartera o monedero. Va **aparte de tu nómina**: lo que pagas en efectivo se descuenta de tu cartera y no de tu ingreso. Mete, saca o corrige el monto cuando quieras y revisa sus movimientos. |
+| 🚌 | **Pasajes al trabajo** | Guarda en **Perfil → Preferencias** cuánto gastas de ida y vuelta y qué días trabajas. Cada periodo solo marcas en el calendario los días que vas y la app hace la suma. |
 | 🗓️ | **Periodos editables** | Semanales, quincenales (1–15 y 16–fin de mes, como la nómina en México) o mensuales. Ponle el nombre que quieras y anota tu sueldo de la semana, quincena o mes. Cambia fechas, tipo, nombre o ingreso cuando lo necesites. |
 | ✅ | **Periodos terminados** | ¿Ya se acabó el dinero o ya pasó la quincena? Márcalo como **terminado**: se ve tachado y la app y el widget pasan solos al periodo nuevo. Si te equivocas, lo reabres. |
 | 🏪 | **588 comercios y servicios de México** | CFE, Telcel, Telmex, izzi, OXXO, Walmart, Netflix, Spotify, farmacias, gasolineras, bancos, apps de comida, ropa y calzado (Panam, Lob, Dportenis, Calzzapato, Tommy, Lacoste…), entretenimiento (Superboletos, Roblox, Epic Games, CMLL, boliche, museo, balneario…), paquetería, envíos de dinero, belleza, apps, donativos, estacionamiento, servicios del hogar, préstamos personales (Monte de Piedad, Compartamos, Kueski, préstamo de familiar…) y más, en **49 categorías**. Más de 430 con su logo incluido. |
 | 🧾 | **Nuevo gasto más rápido** | Escribe el monto, elige dónde fue y listo: si es un comercio del catálogo (OXXO, CFE…), la categoría y el ícono se ponen solos. El día se elige con un toque: Hoy, Ayer, Antier o cualquiera de los últimos 14 días. |
 | 🛒 | **Tienditas y negocios de barrio** | Tiendita de la esquina, abarrotes, mercado, tianguis, tortillería, panadería, taquería, recaudería, carnicería, purificadora, papelería, lavandería, estética y más, cada uno con su ícono. |
-| 🚇 | **Transporte CDMX y Edomex** | Metro, Metrobús, Trolebús, Tren Ligero, Cablebús, RTP, Ecobici, Suburbano, Interurbano, corredores, microbús, combi y taxi, con íconos propios y **tarifa sugerida** (nov 2026). Registra línea (hasta dónde llega), de dónde a dónde y **transbordos**; los transbordos dentro de Metro o Metrobús no se cobran. **Calcula tus pasajes**: costo por viaje, ida y vuelta y los días que viajas, para saber cuánto gastas al día, a la semana y hasta la próxima quincena. |
+| 🚇 | **Transporte CDMX y Edomex** | Metro, Metrobús, Trolebús, Tren Ligero, Cablebús, RTP, Ecobici, Suburbano, Interurbano, corredores, microbús, combi y taxi, con íconos propios y **tarifa sugerida** (nov 2026). Registra línea (hasta dónde llega), de dónde a dónde y **transbordos**; los transbordos dentro de Metro o Metrobús no se cobran. Con ese recorrido también puedes calcular los pasajes de todo el periodo. |
 | 🎨 | **Ícono o imagen en cualquier gasto** | Ponle a un gasto su propio ícono con color o una imagen, aunque no tenga comercio. Administra tus categorías: nombre, ícono, color, imagen o eliminarlas (sus gastos pasan a "Otro"). |
 | ➕ | **Tus propios comercios y categorías** | ¿Usas uno que no está? Créalo con nombre, categoría y logo. Se asigna solo a tus gastos y el registro automático también lo reconoce. |
 | 🖼️ | **Logos personalizados** | ¿Falta un logo? Mantén presionado el comercio y pon una URL (SVG, PNG, JPG, GIF, WebP) o una imagen de tu teléfono. |
@@ -70,7 +72,7 @@ Periodos, gastos, tienditas, tarjetas de débito y crédito con compras a meses,
 <details>
 <summary><b>Activar el registro automático de gastos</b></summary>
 
-1. En la app ve a **Perfil → Registrar gastos automáticamente** y enciéndelo.
+1. En la app ve a **Perfil → Preferencias → Registro automático** y enciéndelo.
 2. Se abrirá Ajustes: activa **MiCochi** en *Acceso a notificaciones*.
 3. Si Android dice que es un **ajuste restringido** (pasa con apps instaladas desde APK en Android 13+): *Ajustes → Apps → MiCochi → ⋮ → Permitir ajustes restringidos*, y repite el paso 2.
 
@@ -87,6 +89,8 @@ Periodos, gastos, tienditas, tarjetas de débito y crédito con compras a meses,
 ### ✨ Features
 
 - **At-a-glance home**: what's left, with one bar splitting your income into paid, still to pay and free (red when you're short).
+- **Cash in your wallet**: track the cash you carry, kept **separate from your paycheck**. Cash purchases come out of your wallet, not your income.
+- **Commute calculator**: save your round-trip fare and workdays once, then tap the days you'll travel and the total is added up for you.
 - **Editable periods**: weekly, biweekly (Mexican payroll split) or monthly. **Mark a period as finished**: it's struck through and the app and widgets move to the new one.
 - **Neighborhood shops**: corner store, abarrotes, market, tianguis, tortillería, taquería and more, each with its own icon.
 - **Extra income types** with icons: aguinaldo (Christmas bonus), bonus, vacation premium, profit sharing, tanda and more.
