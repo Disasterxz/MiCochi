@@ -4,12 +4,12 @@
 
 # MiCochi
 
-**Tu cochinito digital: ahorra, registra y controla tus gastos, 100% en tu teléfono.**
+**Tu cochinito digital: ahorra, registra y controla tus gastos, en tu celular y tu tablet.**
 Periodos, gastos, efectivo en tu cartera, pasajes, tienditas, tarjetas de débito y crédito con compras a meses, recordatorios y registro automático desde las notificaciones de tu banco.
 
-[![Versión](https://img.shields.io/badge/versión-4.1-B8461B?style=for-the-badge)](../../releases/latest)
+[![Versión](https://img.shields.io/badge/versión-4.2-B8461B?style=for-the-badge)](../../releases/latest)
 [![Android](https://img.shields.io/badge/Android-10%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](../../releases/latest)
-[![Tamaño](https://img.shields.io/badge/APK-7.9%20MB-5E554A?style=for-the-badge)](../../releases/latest)
+[![Tamaño](https://img.shields.io/badge/APK-8.0%20MB-5E554A?style=for-the-badge)](../../releases/latest)
 
 
 ### [⬇️ Descargar la última versión](../../releases/latest)
@@ -22,13 +22,14 @@ Periodos, gastos, efectivo en tu cartera, pasajes, tienditas, tarjetas de débit
 
 ## 🇲🇽 Español
 
-**MiCochi** (antes *Control de Gastos*) es una app de Android para llevar tus finanzas personales y ahorrar **sin cuentas, sin nube y sin anuncios**. Todo se guarda solo en tu teléfono y puedes respaldarlo cuando quieras.
+**MiCochi** (antes *Control de Gastos*) es una app de Android para llevar tus finanzas personales y ahorrar **sin anuncios**. Úsala sin cuenta, con todo guardado solo en tu teléfono, o crea una para ver lo mismo en tu celular y tu tablet.
 
 ### ✨ Qué puedes hacer
 
 | | Función | Detalle |
 |---|---|---|
 | 🏠 | **Inicio de un vistazo** | Cuánto te queda, con una barra que reparte tu ingreso entre **pagado**, **por pagar** y **libre** (en rojo si te falta dinero). Botones rápidos para anotar un gasto, una compra en la tiendita, tus pasajes o un ingreso. |
+| ☁️ | **Cuenta y sincronización** | Opcional. Crea una cuenta con tu correo en **Perfil → Cuenta y sincronización** y entra con ella en tus otros dispositivos: ves lo mismo en todos. Lo que ya tenías anotado pasa a tu cuenta sin perderse. Sin internet sigues anotando y los cambios se juntan al volver la conexión. Las fotos e imágenes subidas desde el teléfono no se sincronizan. |
 | 👛 | **Efectivo en tu cartera** | Anota cuánto dinero traes en la cartera o monedero. Va **aparte de tu nómina**: lo que pagas en efectivo se descuenta de tu cartera y no de tu ingreso. Mete, saca o corrige el monto cuando quieras y revisa sus movimientos. |
 | 🚌 | **Pasajes al trabajo** | Guarda en **Perfil → Preferencias** cuánto gastas de ida y vuelta y qué días trabajas. Cada periodo solo marcas en el calendario los días que vas y la app hace la suma, sin pedirte otra fecha. |
 | 🗓️ | **Periodos editables** | Semanales, quincenales (1–15 y 16–fin de mes, como la nómina en México) o mensuales. Ponle el nombre que quieras y anota tu sueldo de la semana, quincena o mes. Cambia fechas, tipo, nombre o ingreso cuando lo necesites. |
@@ -56,7 +57,9 @@ Periodos, gastos, efectivo en tu cartera, pasajes, tienditas, tarjetas de débit
 
 ### 🔒 Privacidad
 
-- Sin cuentas ni servidores: tus datos viven en una base de datos privada de la app.
+- La cuenta es **opcional**. Sin ella, tus datos se quedan en una base de datos privada de la app y no se suben a ningún servidor.
+- Si creas una cuenta, tus gastos, ingresos, tarjetas, recordatorios y perfil también se guardan en la nube de Google (Firebase). Viajan cifrados y otros usuarios no pueden verlos. No tienen cifrado de extremo a extremo: quien administra el proyecto de MiCochi tiene acceso técnico a ellos.
+- Puedes eliminar tu cuenta y lo guardado en la nube desde la misma app.
 - El registro automático viene **apagado** y solo funciona si tú das acceso a notificaciones. El texto se analiza en el teléfono y se descarta.
 - Las tarjetas solo indican *qué* tarjeta tienes: nunca número, CVV ni vencimiento.
 - Las actualizaciones conservan tus datos (migraciones de base de datos sin borrado).
@@ -84,11 +87,12 @@ Periodos, gastos, efectivo en tu cartera, pasajes, tienditas, tarjetas de débit
 
 ## 🇺🇸 English
 
-**MiCochi** (“my piggy bank”, formerly *Control de Gastos*) is an Android personal-finance and savings app with **no accounts, no cloud, and no ads**. Everything stays on your phone, and you can back it up whenever you want.
+**MiCochi** (“my piggy bank”, formerly *Control de Gastos*) is an Android personal-finance and savings app with **no ads**. Use it without an account and everything stays on your phone, or create one to see the same data on your phone and tablet.
 
 ### ✨ Features
 
 - **At-a-glance home**: what's left, with one bar splitting your income into paid, still to pay and free (red when you're short).
+- **Optional account and sync**: sign up with your email to keep your devices in step. Existing data moves into your account, and it works offline. Synced data is stored in Google Firebase, not end-to-end encrypted, and can be deleted from the app.
 - **Cash in your wallet**: track the cash you carry, kept **separate from your paycheck**. Cash purchases come out of your wallet, not your income.
 - **Commute calculator**: save your round-trip fare and workdays once, then tap the days you'll travel and the total is added up for you.
 - **Editable periods**: weekly, biweekly (Mexican payroll split) or monthly. **Mark a period as finished**: it's struck through and the app and widgets move to the new one.
